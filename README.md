@@ -5,16 +5,15 @@ _Analyzing EV adoption, BEV vs PHEV mix, electric range, and geographic trends a
 ---
 
 ## 📌 Table of Contents
-- [Overview](#overview)  
-- [Problem Statement & KPIs](#problem-statement--kpis)  
-- [Dataset](#dataset)  
-- [Tools & Technologies](#tools--technologies)  
-- [Project Structure](#project-structure)   
-- [KPIs & Chart Requirements](#kpis--chart-requirements)  
-- [Dashboard](#dashboard)  
-- [How to Run This Project](#how-to-run-this-project)  
-- [Key Findings](#key-findings)  
-- [Author & Contact](#author--contact)
+- [Overview](#-overview)
+- [Problem Statement & KPIs](#-problem-statement--kpis)
+- [Dataset](#-dataset)
+- [Tools & Technologies](#-tools--technologies)
+- [Project Structure](#-project-structure)
+- [KPIs & Chart Requirements](#-kpis--chart-requirements-tableau)
+- [Dashboard](#-dashboard)
+- [Key Findings](#-key-findings)
+- [Author & Contact](#-author--contact)
 
 ---
 
@@ -35,9 +34,9 @@ This project analyzes electric vehicle (EV) registrations across all U.S. states
 ---
 
 ## 📂 Dataset
-- Download Link: https://drive.google.com/drive/folders/1YviyK5J_0LS9yBb2lNh2Fyap1xlyec7W
-- Format: CSV (or Excel). Example file: `data/ev_registrations.csv`  
-- Key columns (required):
+- **Download Link:** [Google Drive Dataset](https://drive.google.com/drive/folders/1YviyK5J_0LS9yBb2lNh2Fyap1xlyec7W)
+- **Format:** CSV (or Excel). Example file: `data/ev_registrations.csv`  
+- **Key Columns:**
   - `model_year` (e.g., 2018)  
   - `make` / `brand` (manufacturer)  
   - `model` (vehicle model)  
@@ -47,6 +46,7 @@ This project analyzes electric vehicle (EV) registrations across all U.S. states
   - `state` (US state code / name)  
   - `registration_id` or `count` (optional — unique id or aggregated counts)
 
+---
 
 ## 🛠️ Tools & Technologies
 - **Tableau Desktop / Tableau Public** — dashboard & KPIs (`.twb` / `.twbx`)  
@@ -60,6 +60,7 @@ ev-market-analysis/
 │
 ├── README.md
 ├── .gitignore
+│
 ├── data/
 │ └── ev_registrations.csv
 │
@@ -72,9 +73,9 @@ ev-market-analysis/
 └── docs/
 └── KPI_definitions.md
 
-## 📈 KPIs & Chart Requirements (Tableau)
+---
 
-Below are the charts requested and how to implement them in Tableau:
+## 📈 KPIs & Chart Requirements (Tableau)
 
 ### **1. Total Vehicles by Model Year (From 2010 Onwards)**
 - **Chart Type:** Line / Area Chart  
@@ -131,12 +132,7 @@ Below are the charts requested and how to implement them in Tableau:
 
 ## 🖥️ Dashboard
 
-The Tableau dashboard should combine the following elements:
-
----
-
-## Header KPI Tiles
-
+### **Header KPI Tiles**
 - **Total Vehicles:** 127,527  
 - **Average Electric Range:** 74.41 miles  
 - **BEV Percentage:** 82.2% (104,850 vehicles)  
@@ -144,8 +140,7 @@ The Tableau dashboard should combine the following elements:
 
 ---
 
-## Visuals
-
+### **Visuals**
 - **Time-Series Line Chart (Model Year):**  
   Displays total vehicles per year from 2011 to 2024, showing growth peaks (e.g., 28.5K in 2023).
 
@@ -172,20 +167,20 @@ The Tableau dashboard should combine the following elements:
 
 ---
 
-## Filters
-
+### **Filters**
 - **Year Range Slider:** 2011–2024  
 - **State Selector:** All U.S. states selectable  
 - **EV Type Selector:** BEV or PHEV  
 - **CAFV Eligibility Filter:** Eligible, Not Eligible, Unknown
 
+---
 
 ## 📸 Dashboard Preview
-
 ![EV Dashboard Preview](Images/Dashboard_preview_image.png)
 
+---
 
-## 📊 Key-Findings
+## 📊 Key Findings
 
 ### **Key Statistics**
 - The dashboard tracks a total of **127,527 electric vehicles** in the USA.  
@@ -221,6 +216,7 @@ The Tableau dashboard should combine the following elements:
 - **43.85% (55,921)** of vehicles are eligible for **CAFV incentives**, but **47.53%** are marked as **“CAFV Unknown”**.  
 - Only **8.62%** are categorized as **“CAFV Not Eligible”**.
 
+---
 
 ## 🧑‍💻 Author & Contact
 
