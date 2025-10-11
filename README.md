@@ -180,8 +180,10 @@ The Tableau dashboard should combine the following elements:
 - **CAFV Eligibility Filter:** Eligible, Not Eligible, Unknown
 
 
-📸 *Include a preview image:*  
-`Images/Dashboard_preview_img.png` — screenshot of your Tableau dashboard.
+## 📸 Dashboard Preview
+
+![EV Dashboard Preview](Images/Dashboard_preview_image.png)
+
 
 ## 📊 Key-Findings
 
